@@ -1,0 +1,3 @@
+Patient_ID,Admission_ID,Department,Admission_Date,Discharge_Date,Bed_ID,Bed_Capacity,Patient_Status,Admission_Type,Gender,Age,Length_of_Stay,Data_Origin,Test_Case_Tag
+SYN-PT-9901,ADM-2026-9901,Cardiology,2026-04-18,2026-04-14,CAR-B02,7,Discharged,Emergency,Male,61,,SYNTHETIC_SAMPLE,DQ_INVALID_DATE_ORDER
+SYN-PT-9902,ADM-2026-9902,Orthopedics,2026-05-22,2026-05-19,ORT-B03,6,Discharged,Planned / Elective,Female,54,,SYNTHETIC_SAMPLE,DQ_INVALID_DATE_ORDER

@@ -1,0 +1,435 @@
+{
+  "projectNumber": 14,
+  "projectTitle": "Hospital Admissions and Bed Occupancy Dashboard",
+  "dataNotice": "100% Synthetic Sample Dataset generated deterministically for academic & analytics demonstration.",
+  "reportingPeriod": {
+    "start": "2026-01-01",
+    "end": "2026-06-30",
+    "totalDays": 181
+  },
+  "totalBedCapacity": 40,
+  "departments": [
+    {
+      "name": "General Medicine",
+      "code": "GEN",
+      "capacity": 11,
+      "avgLos": 5.2,
+      "weight": 28
+    },
+    {
+      "name": "Cardiology",
+      "code": "CAR",
+      "capacity": 7,
+      "avgLos": 6.4,
+      "weight": 18
+    },
+    {
+      "name": "Orthopedics",
+      "code": "ORT",
+      "capacity": 6,
+      "avgLos": 6.8,
+      "weight": 15
+    },
+    {
+      "name": "Emergency & ICU",
+      "code": "ICU",
+      "capacity": 6,
+      "avgLos": 8.1,
+      "weight": 16
+    },
+    {
+      "name": "Neurology",
+      "code": "NEU",
+      "capacity": 5,
+      "avgLos": 7.4,
+      "weight": 11
+    },
+    {
+      "name": "Pediatrics",
+      "code": "PED",
+      "capacity": 5,
+      "avgLos": 3.9,
+      "weight": 12
+    }
+  ],
+  "rawRowCount": 830,
+  "cleanedRowCount": 816,
+  "quarantinedRowCount": 2,
+  "anomaliesFixed": {
+    "exactDuplicatesRemoved": 12,
+    "invalidDateOrderQuarantined": 2,
+    "messyDepartmentStringsCleaned": 25,
+    "nonIsoDatesStandardized": 53,
+    "sameDayDischargesPreserved": 18,
+    "missingDischargeDatesActive": 28,
+    "overlappingStaysFlagged": 12
+  },
+  "verifiedKpis": {
+    "totalAdmissions": 816,
+    "totalDischarged": 788,
+    "activeAdmitted": 28,
+    "snapshotOccupiedBeds": 28,
+    "snapshotAvailableBeds": 12,
+    "totalAvailableBedDays": 7240,
+    "deduplicatedOccupiedBedDays": 4679,
+    "naiveUndeduplicatedBedDays": 4711,
+    "doubleCountAvoidedDays": 32,
+    "bedOccupancyPct": 64.63,
+    "averageLengthOfStay": 5.73,
+    "totalDischargedLosDays": 4513
+  },
+  "topPeakDays": [
+    {
+      "date": "2026-06-28",
+      "occupiedBeds": 39,
+      "occupancyPct": 97.5
+    },
+    {
+      "date": "2026-03-19",
+      "occupiedBeds": 37,
+      "occupancyPct": 92.5
+    },
+    {
+      "date": "2026-03-20",
+      "occupiedBeds": 37,
+      "occupancyPct": 92.5
+    },
+    {
+      "date": "2026-05-19",
+      "occupiedBeds": 37,
+      "occupancyPct": 92.5
+    },
+    {
+      "date": "2026-05-23",
+      "occupiedBeds": 37,
+      "occupancyPct": 92.5
+    },
+    {
+      "date": "2026-06-29",
+      "occupiedBeds": 37,
+      "occupancyPct": 92.5
+    },
+    {
+      "date": "2026-05-18",
+      "occupiedBeds": 36,
+      "occupancyPct": 90
+    },
+    {
+      "date": "2026-05-22",
+      "occupiedBeds": 36,
+      "occupancyPct": 90
+    },
+    {
+      "date": "2026-02-09",
+      "occupiedBeds": 35,
+      "occupancyPct": 87.5
+    },
+    {
+      "date": "2026-03-13",
+      "occupiedBeds": 35,
+      "occupancyPct": 87.5
+    }
+  ],
+  "manual20Verification": [
+    {
+      "serialNo": 1,
+      "Patient_ID": "SYN-PT-5528",
+      "Admission_ID": "ADM-2026-1039",
+      "Department": "General Medicine",
+      "Bed_ID": "GEN-B01",
+      "Admission_Date": "2026-01-08",
+      "Discharge_Date": "2026-01-08",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-08 - 2026-01-08 = 0 days",
+      "Manual_LOS": 0,
+      "System_LOS": 0,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "TC1_SAME_DAY_DISCHARGE"
+    },
+    {
+      "serialNo": 2,
+      "Patient_ID": "SYN-PT-5277",
+      "Admission_ID": "ADM-2026-1027",
+      "Department": "General Medicine",
+      "Bed_ID": "GEN-B01",
+      "Admission_Date": "2026-01-14",
+      "Discharge_Date": "2026-01-14",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-14 - 2026-01-14 = 0 days",
+      "Manual_LOS": 0,
+      "System_LOS": 0,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "TC1_SAME_DAY_DISCHARGE"
+    },
+    {
+      "serialNo": 3,
+      "Patient_ID": "SYN-PT-5385",
+      "Admission_ID": "ADM-2026-1033",
+      "Department": "General Medicine",
+      "Bed_ID": "GEN-B01",
+      "Admission_Date": "2026-01-23",
+      "Discharge_Date": "2026-01-23",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-23 - 2026-01-23 = 0 days",
+      "Manual_LOS": 0,
+      "System_LOS": 0,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "TC1_SAME_DAY_DISCHARGE"
+    },
+    {
+      "serialNo": 4,
+      "Patient_ID": "SYN-PT-5667",
+      "Admission_ID": "ADM-2026-1045",
+      "Department": "General Medicine",
+      "Bed_ID": "GEN-B01",
+      "Admission_Date": "2026-06-18",
+      "Discharge_Date": "NULL (Active)",
+      "Patient_Status": "Admitted",
+      "Formula_Check": "NULL (Excluded from ALOS; Active up to 2026-06-30)",
+      "Manual_LOS": "NULL (Active)",
+      "System_LOS": "NULL (Active)",
+      "Match_Status": "VERIFIED",
+      "Test_Case": "TC2_MISSING_DISCHARGE_DATE"
+    },
+    {
+      "serialNo": 5,
+      "Patient_ID": "SYN-PT-5438",
+      "Admission_ID": "ADM-2026-1052",
+      "Department": "General Medicine",
+      "Bed_ID": "GEN-B08",
+      "Admission_Date": "2026-06-18",
+      "Discharge_Date": "NULL (Active)",
+      "Patient_Status": "Admitted",
+      "Formula_Check": "NULL (Excluded from ALOS; Active up to 2026-06-30)",
+      "Manual_LOS": "NULL (Active)",
+      "System_LOS": "NULL (Active)",
+      "Match_Status": "VERIFIED",
+      "Test_Case": "TC2_MISSING_DISCHARGE_DATE"
+    },
+    {
+      "serialNo": 6,
+      "Patient_ID": "SYN-PT-5451",
+      "Admission_ID": "ADM-2026-1049",
+      "Department": "General Medicine",
+      "Bed_ID": "GEN-B05",
+      "Admission_Date": "2026-06-19",
+      "Discharge_Date": "NULL (Active)",
+      "Patient_Status": "Admitted",
+      "Formula_Check": "NULL (Excluded from ALOS; Active up to 2026-06-30)",
+      "Manual_LOS": "NULL (Active)",
+      "System_LOS": "NULL (Active)",
+      "Match_Status": "VERIFIED",
+      "Test_Case": "TC2_MISSING_DISCHARGE_DATE"
+    },
+    {
+      "serialNo": 7,
+      "Patient_ID": "SYN-PT-5221",
+      "Admission_ID": "ADM-2026-1001",
+      "Department": "Neurology",
+      "Bed_ID": "NEU-B01",
+      "Admission_Date": "2026-03-10",
+      "Discharge_Date": "2026-03-16",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-03-16 - 2026-03-10 = 6 days",
+      "Manual_LOS": 6,
+      "System_LOS": 6,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "TC3_OVERLAPPING_STAY_PRIMARY"
+    },
+    {
+      "serialNo": 8,
+      "Patient_ID": "SYN-PT-5440",
+      "Admission_ID": "ADM-2026-1006",
+      "Department": "Pediatrics",
+      "Bed_ID": "PED-B01",
+      "Admission_Date": "2026-03-10",
+      "Discharge_Date": "2026-03-17",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-03-17 - 2026-03-10 = 7 days",
+      "Manual_LOS": 7,
+      "System_LOS": 7,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "TC3_OVERLAPPING_STAY_PRIMARY"
+    },
+    {
+      "serialNo": 9,
+      "Patient_ID": "SYN-PT-5333",
+      "Admission_ID": "ADM-2026-1002",
+      "Department": "General Medicine",
+      "Bed_ID": "GEN-B01",
+      "Admission_Date": "2026-03-11",
+      "Discharge_Date": "2026-03-17",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-03-17 - 2026-03-11 = 6 days",
+      "Manual_LOS": 6,
+      "System_LOS": 6,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "TC3_OVERLAPPING_STAY_PRIMARY"
+    },
+    {
+      "serialNo": 10,
+      "Patient_ID": "SYN-PT-5069",
+      "Admission_ID": "ADM-2026-1003",
+      "Department": "Cardiology",
+      "Bed_ID": "CAR-B01",
+      "Admission_Date": "2026-03-12",
+      "Discharge_Date": "2026-03-19",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-03-19 - 2026-03-12 = 7 days",
+      "Manual_LOS": 7,
+      "System_LOS": 7,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "TC3_OVERLAPPING_STAY_PRIMARY"
+    },
+    {
+      "serialNo": 11,
+      "Patient_ID": "SYN-PT-5224",
+      "Admission_ID": "ADM-2026-1105",
+      "Department": "Pediatrics",
+      "Bed_ID": "PED-B01",
+      "Admission_Date": "2026-01-01",
+      "Discharge_Date": "2026-01-04",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-04 - 2026-01-01 = 3 days",
+      "Manual_LOS": 3,
+      "System_LOS": 3,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "STANDARD_DISCHARGE"
+    },
+    {
+      "serialNo": 12,
+      "Patient_ID": "SYN-PT-5553",
+      "Admission_ID": "ADM-2026-1116",
+      "Department": "Emergency & ICU",
+      "Bed_ID": "ICU-B01",
+      "Admission_Date": "2026-01-01",
+      "Discharge_Date": "2026-01-08",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-08 - 2026-01-01 = 7 days",
+      "Manual_LOS": 7,
+      "System_LOS": 7,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "STANDARD_DISCHARGE"
+    },
+    {
+      "serialNo": 13,
+      "Patient_ID": "SYN-PT-5183",
+      "Admission_ID": "ADM-2026-1086",
+      "Department": "Orthopedics",
+      "Bed_ID": "ORT-B02",
+      "Admission_Date": "2026-01-02",
+      "Discharge_Date": "2026-01-13",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-13 - 2026-01-02 = 11 days",
+      "Manual_LOS": 11,
+      "System_LOS": 11,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "STANDARD_DISCHARGE"
+    },
+    {
+      "serialNo": 14,
+      "Patient_ID": "SYN-PT-5232",
+      "Admission_ID": "ADM-2026-1090",
+      "Department": "Orthopedics",
+      "Bed_ID": "ORT-B03",
+      "Admission_Date": "2026-01-02",
+      "Discharge_Date": "2026-01-12",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-12 - 2026-01-02 = 10 days",
+      "Manual_LOS": 10,
+      "System_LOS": 10,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "STANDARD_DISCHARGE"
+    },
+    {
+      "serialNo": 15,
+      "Patient_ID": "SYN-PT-5083",
+      "Admission_ID": "ADM-2026-1135",
+      "Department": "Pediatrics",
+      "Bed_ID": "PED-B02",
+      "Admission_Date": "2026-01-02",
+      "Discharge_Date": "2026-01-06",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-06 - 2026-01-02 = 4 days",
+      "Manual_LOS": 4,
+      "System_LOS": 4,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "STANDARD_DISCHARGE"
+    },
+    {
+      "serialNo": 16,
+      "Patient_ID": "SYN-PT-5087",
+      "Admission_ID": "ADM-2026-1150",
+      "Department": "Emergency & ICU",
+      "Bed_ID": "ICU-B02",
+      "Admission_Date": "2026-01-02",
+      "Discharge_Date": "2026-01-07",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-07 - 2026-01-02 = 5 days",
+      "Manual_LOS": 5,
+      "System_LOS": 5,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "STANDARD_DISCHARGE"
+    },
+    {
+      "serialNo": 17,
+      "Patient_ID": "SYN-PT-5439",
+      "Admission_ID": "ADM-2026-1189",
+      "Department": "Emergency & ICU",
+      "Bed_ID": "ICU-B04",
+      "Admission_Date": "2026-01-02",
+      "Discharge_Date": "2026-01-13",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-13 - 2026-01-02 = 11 days",
+      "Manual_LOS": 11,
+      "System_LOS": 11,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "STANDARD_DISCHARGE"
+    },
+    {
+      "serialNo": 18,
+      "Patient_ID": "SYN-PT-5533",
+      "Admission_ID": "ADM-2026-1148",
+      "Department": "General Medicine",
+      "Bed_ID": "GEN-B05",
+      "Admission_Date": "2026-01-03",
+      "Discharge_Date": "2026-01-10",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-10 - 2026-01-03 = 7 days",
+      "Manual_LOS": 7,
+      "System_LOS": 7,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "STANDARD_DISCHARGE"
+    },
+    {
+      "serialNo": 19,
+      "Patient_ID": "SYN-PT-5445",
+      "Admission_ID": "ADM-2026-1154",
+      "Department": "Cardiology",
+      "Bed_ID": "CAR-B02",
+      "Admission_Date": "2026-01-03",
+      "Discharge_Date": "2026-01-07",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-07 - 2026-01-03 = 4 days",
+      "Manual_LOS": 4,
+      "System_LOS": 4,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "STANDARD_DISCHARGE"
+    },
+    {
+      "serialNo": 20,
+      "Patient_ID": "SYN-PT-5340",
+      "Admission_ID": "ADM-2026-1171",
+      "Department": "Orthopedics",
+      "Bed_ID": "ORT-B05",
+      "Admission_Date": "2026-01-03",
+      "Discharge_Date": "2026-01-07",
+      "Patient_Status": "Discharged",
+      "Formula_Check": "2026-01-07 - 2026-01-03 = 4 days",
+      "Manual_LOS": 4,
+      "System_LOS": 4,
+      "Match_Status": "VERIFIED",
+      "Test_Case": "STANDARD_DISCHARGE"
+    }
+  ]
+}
