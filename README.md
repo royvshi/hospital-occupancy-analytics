@@ -82,7 +82,14 @@ npm run build
 npm run preview
 ```
 
-### 3. (Optional) Run Python Cleaning Script & Flask Backend
+### 3. Run the Streamlit Dashboard (Python Web App)
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+### 4. (Optional) Run Python Cleaning Script & Flask Backend
 
 ```bash
 pip install -r python/requirements.txt
